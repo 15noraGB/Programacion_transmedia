@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Viaje a Júpiter - CosmoTours | El Gigante Gaseoso</title>
+  <link rel="stylesheet" href="../css/estilos.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="nav-logo">
+      <a href="../index.html" class="logo">CosmoTours</a>
+    </div>
+    <ul class="nav-menu">
+      <li><a href="../index.html" class="nav-link">Inicio</a></li>
+      <li><a href="../sobre-nosotros.html" class="nav-link">Sobre Nosotros</a></li>
+    </ul>
+  </header>
+
+ <main class="planeta-detail jupiter">
+  <section class="planeta-hero jupiter-hero">
+    <div class="planeta-hero-content">
+      <h1 class="planeta-title">Júpiter</h1>
+      <p class="planeta-subtitle">El Rey del Sistema Solar</p>
+      <div class="hero-badge">
+        <span class="badge">🌪️ Aventura Extrema</span>
+      </div>
+    </div>
+    <div class="planeta-hero-overlay"></div>
+  </section>
+
+    <section class="planeta-content">
+      <div class="container">
+        <div class="planeta-featured-img">
+          <img src="../img/jupiter.jpg" alt="Vista espectacular de Júpiter y su Gran Mancha Roja" class="featured-image" loading="lazy">
+          <div class="image-caption">Júpiter y su icónica Gran Mancha Roja - Créditos: CosmoTours Imaging</div>
+        </div>
+
+        <article class="planeta-intro">
+          <h2>Enfrenta al Gigante</h2>
+          <p>Vive la experiencia única de orbitar el planeta más grande de nuestro sistema solar. Observa las tormentas eternas, los cinturones de nubes en movimiento y la majestuosa Gran Mancha Roja desde una perspectiva que pocos han contemplado.</p>
+        </article>
+
+        <div class="info-grid">
+          <article class="info-card">
+            <div class="card-icon">🚀</div>
+            <h3>Detalles del Viaje</h3>
+            <ul class="info-list">
+              <li><strong>Duración:</strong> 14 días terrestres</li>
+              <li><strong>Tiempo de viaje:</strong> 18 meses (criogenia avanzada)</li>
+              <li><strong>Grupo máximo:</strong> 8 personas</li>
+              <li><strong>Nave:</strong> CosmoXplorer Jupiter One</li>
+            </ul>
+          </article>
+
+          <article class="info-card">
+            <div class="card-icon">🌟</div>
+            <h3>Experiencias Únicas</h3>
+            <ul class="info-list">
+              <li>Observación de la Gran Mancha Roja desde órbita cercana</li>
+              <li>Tour por los anillos de Júpiter</li>
+              <li>Avistamiento de las lunas galileanas</li>
+              <li>Simulador de ingreso atmosférico</li>
+              <li>Sesión fotográfica con auroras jovianas</li>
+            </ul>
+          </article>
+
+          <article class="info-card">
+            <div class="card-icon">🌡️</div>
+            <h3>Características Jovianas</h3>
+            <ul class="info-list">
+              <li><strong>Clima:</strong> Tormentas perpetuas y vientos de 600 km/h</li>
+              <li><strong>Gravedad:</strong> 2.5g (solo en órbita, sin aterrizaje)</li>
+              <li><strong>Atmósfera:</strong> Hidrógeno y helio, presión extrema</li>
+              <li><strong>Temperatura:</strong> -145°C en las nubes superiores</li>
+            </ul>
+          </article>
+
+          <article class="info-card highlight">
+            <div class="card-icon">✅</div>
+            <h3>Todo Incluido</h3>
+            <ul class="info-list">
+              <li>Viaje ida y vuelta en nave de investigación</li>
+              <li>Suite en estación orbital JoveStation</li>
+              <li>Alimentación especial para alta gravedad</li>
+              <li>Trajes de protección para radiación</li>
+              <li>Guías expertos en planetología</li>
+              <li>Seguro de viaje premium</li>
+            </ul>
+          </article>
+        </div>
+
+        <section class="booking-section">
+          <div class="booking-card">
+            <div class="booking-header">
+              <h3>Reserva tu Expedición Joviana</h3>
+              <div class="price-tag">
+                <span class="price">4.800.000 €</span>
+                <span class="price-note">por persona</span>
+              </div>
+            
+            <div class="booking-form">
+              <div class="form-group">
+                <label for="passengers-jupiter">Número de viajeros:</label>
+                <select id="passengers-jupiter" name="passengers">
+                  <option value="1">1 viajero</option>
+                  <option value="2">2 viajero</option>
+                  <option value="3">3 viajero</option>
+                  <option value="4">4 viajero</option>
+                </select>
+              </div>
+              
+              <div class="form-group">
+                <label for="departure-jupiter">Fecha de lanzamiento:</label>
+                <input type="month" id="departure-jupiter" name="departure" min="2025-06">
+              </div>
+
+              <div class="booking-features">
+                <h4>Tu expedición incluye:</h4>
+                <ul>
+                  <li>✅ Nave de investigación de lujo</li>
+                  <li>✅ Alojamiento en estación orbital</li>
+                  <li>✅ Todas las experiencias científicas</li>
+                  <li>✅ Protección anti-radiación completa</li>
+                </ul>
+              </div>
+
+              <button class="btn-booking jupiter" onclick="alert('¡Increíble elección! Tu expedición a Júpiter está confirmada. 🌌 Recibirás el dossier de misión en 48 horas.')">
+                Unirse a la Expedición
+              </button>
+              
+              <p class="booking-note">¿Consultas técnicas? <a href="../sobre-nosotros.html">Nuestros expertos te asesoran</a></p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <h3>CosmoTours</h3>
+        <p>Tu agencia de viajes interplanetarios</p>
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">Inicio</a>
+        <a href="../sobre-nosotros.html">Sobre Nosotros</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 CosmoTours | Agencia de viajes interplanetarios</p>
+    </div>
+  </footer>
+
+</body>
+</html>

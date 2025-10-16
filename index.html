@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CosmoTours | Viaja por el Sistema Solar</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+</head>
+
+
+<body>
+  <header>
+  <nav class="navbar">
+    <div class="nav-logo">
+      <a href="index.html" class="logo">CosmoTours</a>
+    </div>
+    <ul class="nav-menu">
+      <li><a href="index.html" class="nav-link active">Inicio</a></li>
+      <li><a href="sobre-nosotros.html" class="nav-link">Sobre Nosotros</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- Preloader para transiciones -->
+<div id="page-transition" class="page-transition">
+  <div class="transition-content">
+    <div class="transition-rocket">🚀</div>
+    <div class="transition-text">Preparando el viaje...</div>
+  </div>
+</div>
+
+<script src="../js/transiciones.js"></script>
+
+  <section class="hero">
+  <div class="hero-content">
+    <h1 class="hero-title">Explora el Sistema Solar con CosmoTours</h1>
+    <p class="hero-subtitle">Vive la experiencia única de viajar más allá de la Tierra</p>
+    <a href="#destinos" class="btn-hero-rocket">
+  <span class="rocket-icon">🚀</span>
+  <span class="rocket-text">Descubre</span>
+  <span class="rocket-fire"></span>
+</a>
+  <div class="hero-overlay"></div>
+</section>
+
+ <main class="destinos" id="destinos">
+  <h2 class="section-title">Nuestros Destinos Estelares</h2>
+  <div class="planetas-grid">
+    <article class="planeta-card">
+      <div class="planeta-img">
+        <img src="img/marte.jpg" alt="Marte" loading="lazy">
+      </div>
+      <div class="planeta-content">
+        <h3>Marte</h3>
+        <p>Descubre el planeta rojo y sus misteriosos paisajes volcánicos. Visita el Monte Olimpo, el volcán más grande del sistema solar.</p>
+        <a href="planetas/marte.html" class="btn btn-marte">Explorar Marte</a>
+      </div>
+    </article>
+    
+    <article class="planeta-card">
+      <div class="planeta-img">
+        <img src="img/jupiter.jpg" alt="Júpiter" loading="lazy">
+      </div>
+      <div class="planeta-content">
+        <h3>Júpiter</h3>
+        <p>Sumérgete en las tormentas del gigante gaseoso. Observa la Gran Mancha Roja desde una perspectiva única.</p>
+        <a href="planetas/jupiter.html" class="btn btn-jupiter">Explorar Júpiter</a>
+      </div>
+    </article>
+    
+    <article class="planeta-card">
+      <div class="planeta-img">
+        <img src="img/saturno.jpg" alt="Saturno" loading="lazy">
+      </div>
+      <div class="planeta-content">
+        <h3>Saturno</h3>
+        <p>Admira los icónicos anillos desde una vista panorámica única. Experiencia orbital inolvidable.</p>
+        <a href="planetas/saturno.html" class="btn btn-saturno">Explorar Saturno</a>
+      </div>
+    </article>
+  </div>
+</main>
+
+
+ <footer class="footer">
+  <div class="footer-content">
+    <div class="footer-brand">
+      <h3>CosmoTours</h3>
+      <p>Tu agencia de viajes interplanetarios</p>
+    </div>
+    <div class="footer-links">
+      <a href="index.html">Inicio</a>
+      <a href="sobre-nosotros.html">Sobre Nosotros</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2025 CosmoTours | Agencia de viajes interplanetarios</p>
+  </div>
+</footer>
+<!-- Preloader -->
+<div id="preloader" class="preloader">
+  <div class="preloader-content">
+    <div class="rocket-container">
+      <div class="rocket">
+        <div class="rocket-body">
+          <div class="rocket-window"></div>
+        </div>
+        <div class="rocket-fins">
+          <div class="fin left"></div>
+          <div class="fin right"></div>
+        </div>
+        <div class="rocket-fire">
+          <div class="flame"></div>
+          <div class="flame"></div>
+          <div class="flame"></div>
+        </div>
+      </div>
+    </div>
+    <div class="loading-text">Iniciando secuencia de despegue...</div>
+    <div class="loading-bar">
+      <div class="progress"></div>
+    </div>
+  </div>
+</div>
+
+<script src="js/preloader.js"></script>
+
+</body>
+</html>

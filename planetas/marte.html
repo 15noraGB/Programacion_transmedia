@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Viaje a Marte - CosmoTours | Explora el Planeta Rojo</title>
+  <link rel="stylesheet" href="../css/estilos.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navegación consistente -->
+  <header class="navbar">
+    <div class="nav-logo">
+      <a href="../index.html" class="logo">CosmoTours</a>
+    </div>
+    <ul class="nav-menu">
+      <li><a href="../index.html" class="nav-link">Inicio</a></li>
+      <li><a href="../sobre-nosotros.html" class="nav-link">Sobre Nosotros</a></li>
+    </ul>
+  </header>
+
+  <main class="planeta-detail">
+    <!-- Hero Section específica de Marte -->
+    <section class="planeta-hero marte-hero">
+      <div class="planeta-hero-content">
+        <h1 class="planeta-title">Marte</h1>
+        <p class="planeta-subtitle">El Planeta Rojo te espera</p>
+        <div class="hero-badge">
+          <span class="badge">🔥 Más popular</span>
+        </div>
+      </div>
+      <div class="planeta-hero-overlay"></div>
+    </section>
+
+    <!-- Contenido principal -->
+    <section class="planeta-content">
+      <div class="container">
+        <!-- Imagen destacada -->
+        <div class="planeta-featured-img">
+          <img src="../img/marte.jpg" alt="Vista espectacular de Marte" class="featured-image" loading="lazy">
+          <div class="image-caption">Vista orbital del planeta Marte - Créditos: CosmoTours Imaging</div>
+        </div>
+
+        <!-- Información principal -->
+        <article class="planeta-intro">
+          <h2>Explora el Planeta Rojo</h2>
+          <p>Sumérgete en la experiencia única de explorar Marte, el cuarto planeta del sistema solar. Descubre paisajes volcánicos impresionantes, cañones gigantescos y los misterios que esconde este fascinante mundo.</p>
+        </article>
+
+        <!-- Grid de información -->
+        <div class="info-grid">
+          <!-- Detalles del viaje -->
+          <article class="info-card">
+            <div class="card-icon">🚀</div>
+            <h3>Detalles del Viaje</h3>
+            <ul class="info-list">
+              <li><strong>Duración:</strong> 7 días terrestres</li>
+              <li><strong>Tiempo de viaje:</strong> 6 meses (hipersueño incluido)</li>
+              <li><strong>Grupo máximo:</strong> 12 personas</li>
+              <li><strong>Nave:</strong> CosmoXplorer Mars Edition</li>
+            </ul>
+          </article>
+
+          <!-- Experiencias únicas -->
+          <article class="info-card">
+            <div class="card-icon">🌟</div>
+            <h3>Experiencias Incluidas</h3>
+            <ul class="info-list">
+              <li>Excursión al Monte Olimpo (volcán más grande del sistema solar)</li>
+              <li>Recorrido por el Valle Marineris (cañón de 4,000 km)</li>
+              <li>Observación de Fobos y Deimos desde superficie</li>
+              <li>Paseo en rover todoterreno marciano</li>
+              <li>Cena con vistas al atardecer azul</li>
+            </ul>
+          </article>
+
+          <!-- Condiciones -->
+          <article class="info-card">
+            <div class="card-icon">🌡️</div>
+            <h3>Condiciones Marcianas</h3>
+            <ul class="info-list">
+              <li><strong>Clima:</strong> Frío y árido (-63°C promedio)</li>
+              <li><strong>Gravedad:</strong> 0.38g (38% de la Tierra)</li>
+              <li><strong>Atmósfera:</strong> 96% CO₂, trajes especiales requeridos</li>
+              <li><strong>Tormentas de polvo:</strong> Ocasionales, equipos protegidos</li>
+            </ul>
+          </article>
+
+          <!-- Incluye en el paquete -->
+          <article class="info-card highlight">
+            <div class="card-icon">✅</div>
+            <h3>Todo Incluido</h3>
+            <ul class="info-list">
+              <li>Viaje ida y vuelta en nave de lujo</li>
+              <li>Habitación en base marciana con vistas</li>
+              <li>Alimentación gourmet adaptada</li>
+              <li>Equipo de exploración completo</li>
+              <li>Guías expertos en exobiología</li>
+              <li>Seguro de viaje interplanetario</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Sección de reserva -->
+        <section class="booking-section">
+          <div class="booking-card">
+            <div class="booking-header">
+              <h3>Reserva tu Aventura Marciana</h3>
+              <div class="price-tag">
+                <span class="price">2.500.000 €</span>
+                <span class="price-note">por persona</span>
+              </div>
+            </div>
+            
+            <div class="booking-form">
+              <div class="form-group">
+                <label for="passengers">Número de viajeros:</label>
+                <select id="passengers" name="passengers">
+                  <option value="1">1 viajero</option>
+                  <option value="2">2 viajeros</option>
+                  <option value="3">3 viajeros</option>
+                  <option value="4">4 viajeros</option>
+                </select>
+              </div>
+              
+              <div class="form-group">
+                <label for="departure">Fecha preferida de salida:</label>
+                <input type="month" id="departure" name="departure" min="2025-03">
+              </div>
+
+              <div class="booking-features">
+                <h4>Tu reserva incluye:</h4>
+                <ul>
+                  <li>✅ Traslados terrestres y marcianos</li>
+                  <li>✅ Alojamiento 7 noches en Base Ares</li>
+                  <li>✅ Todas las experiencias mencionadas</li>
+                  <li>✅ Soporte médico 24/7</li>
+                </ul>
+              </div>
+
+              <button class="btn-booking marte" onclick="alert('¡Excelente elección! Tu viaje a Marte está siendo procesado. 🚀 Nuestro equipo te contactará en 24 horas.')">
+                Reservar Ahora
+              </button>
+              
+              <p class="booking-note">¿Preguntas? <a href="../sobre-nosotros.html">Contacta con nuestro equipo</a></p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <h3>CosmoTours</h3>
+        <p>Tu agencia de viajes interplanetarios</p>
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">Inicio</a>
+        <a href="../sobre-nosotros.html">Sobre Nosotros</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 CosmoTours | Agencia de viajes interplanetarios</p>
+    </div>
+  </footer>
+
+</body>
+</html>
